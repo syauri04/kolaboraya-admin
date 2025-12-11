@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_home_section_kolaborators",
+  "info": {
+    "displayName": "sectionKolaborator",
+    "icon": "folder"
+  },
+  "options": {},
+  "attributes": {
+    "logoKolaborator": {
+      "type": "media",
+      "multiple": true,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  },
+  "config": {}
+}
